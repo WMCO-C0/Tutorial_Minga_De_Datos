@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #ffffff;
+}
+
+body {
+  @apply text-wikidark font-body;
+  background-color: #ffffff;
+  min-height: 100vh;
+  color: #202122;
+}
+
+::selection {
+  background: #006699;
+  color: #ffffff;
+}
+
+/* Wikipedia-style links with Wikimedia blue */
+a {
+  color: #006699;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #004466;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Simple card style - no glassmorphism */
+.wiki-card {
+  background: #ffffff;
+  border: 1px solid #A2A9B1;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.wiki-card:hover {
+  border-color: #0645AD;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Wikipedia-style table */
+.wiki-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #F8F9FA;
+  border: 1px solid #A2A9B1;
+  margin: 1rem 0;
+}
+
+.wiki-table th {
+  background: #EAECF0;
+  border: 1px solid #A2A9B1;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  font-weight: bold;
+  font-family: Georgia, serif;
+}
+
+.wiki-table td {
+  border: 1px solid #A2A9B1;
+  padding: 0.5rem 0.75rem;
+  vertical-align: top;
+}
+
+.wiki-table tbody tr:hover {
+  background: #F8F9FA;
+}
+
+/* Wikipedia-style button */
+.wiki-button {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #F8F9FA;
+  border: 1px solid #A2A9B1;
+  border-radius: 6px;
+  color: #202122;
+  font-family: 'Courier New', monospace;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.wiki-button:hover {
+  background: #ffffff;
+  border-color: #006699;
+  text-decoration: none;
+}
+
+.wiki-button-primary {
+  background: #006699;
+  color: #ffffff;
+  border-color: #006699;
+}
+
+.wiki-button-primary:hover {
+  background: #004466;
+  border-color: #004466;
+}
+
+.wiki-button-green {
+  background: #339966;
+  color: #ffffff;
+  border-color: #339966;
+}
+
+.wiki-button-green:hover {
+  background: #2a7d55;
+  border-color: #2a7d55;
+}
+
+.wiki-button-red {
+  background: #990000;
+  color: #ffffff;
+  border-color: #990000;
+}
+
+.wiki-button-red:hover {
+  background: #770000;
+  border-color: #770000;
+}
+
+/* Code blocks */
+code, pre {
+  font-family: "Courier New", Courier, monospace;
+  background: #F8F9FA;
+  padding: 0.125rem 0.25rem;
+  border: 1px solid #A2A9B1;
+  border-radius: 4px;
+}
+
+pre {
+  padding: 1rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+  border-radius: 6px;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, serif;
+  border-bottom: 1px solid #A2A9B1;
+  padding-bottom: 0.25rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: normal;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: normal;
+}
+
+/* Wikipedia-style notice boxes */
+.wiki-notice {
+  background: #F8F9FA;
+  border-left: 4px solid #006699;
+  border-radius: 6px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.wiki-notice-success {
+  border-left-color: #339966;
+}
+
+.wiki-notice-warning {
+  border-left-color: #990000;
+  background: #FEF6E7;
+}
